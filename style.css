@@ -6,29 +6,49 @@
 }
 
 body {
-  background: #ffffff;
+  background: linear-gradient(135deg, #1a1a2e, #16213e 45%, #0f3460);
   min-height: 100vh;
   padding: 20px;
 }
 
 main {
-  background-color: #b7b7b7;
+  background: linear-gradient(
+    160deg,
+    rgba(255, 255, 255, 0.08),
+    rgba(255, 255, 255, 0.03)
+  );
+  border: 1px solid rgba(240, 160, 75, 0.25);
   max-width: 800px;
   margin: auto;
   padding: 30px;
-  border-radius: 15px;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  border-radius: 18px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.45);
+  animation: fade-in 0.6s ease;
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 h1 {
   text-align: center;
-  background: #f0a04b;
+  background: linear-gradient(90deg, #f0a04b, #e63946);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
+  color: #f0a04b;
   margin-bottom: 30px;
-  font-size: 2.5em;
+  font-size: 2.6em;
   font-weight: bold;
+  letter-spacing: 1px;
+  text-transform: uppercase;
 }
 
 .logo-container {
@@ -39,25 +59,31 @@ h1 {
 .JF-logo {
   width: 200px;
   height: auto;
-  border-radius: 10px;
-  transition: transform 0.3s ease;
+  border-radius: 16px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.5);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
 .JF-logo:hover {
   transform: scale(1.05);
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.6);
 }
 
 .description {
   font-size: 18px;
   line-height: 1.6;
-  color: #ffffff;
+  color: #e8e8ec;
   margin-bottom: 30px;
   text-align: justify;
 }
 
+.description strong {
+  color: #f0a04b;
+}
+
 .download-link {
   display: inline-block;
-  background: #f0a04b;
+  background: linear-gradient(90deg, #f0a04b, #e63946);
   color: white;
   padding: 12px 25px;
   text-decoration: none;
@@ -65,11 +91,12 @@ h1 {
   font-weight: bold;
   transition: all 0.3s ease;
   margin: 10px 5px;
+  box-shadow: 0 4px 15px rgba(230, 57, 70, 0.35);
 }
 
 .download-link:hover {
   transform: translateY(-2px);
-  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+  box-shadow: 0 6px 22px rgba(230, 57, 70, 0.5);
 }
 
 .video-container {
@@ -82,7 +109,8 @@ h1 {
   max-width: 560px;
   height: 315px;
   border-radius: 10px;
-  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+  border: 1px solid rgba(240, 160, 75, 0.25);
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.4);
 }
 
 @media (max-width: 768px) {
